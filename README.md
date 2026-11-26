@@ -1,18 +1,24 @@
-# 👋 Hey, I'm Larrox
+# Hey, I'm Larrox 👋
 
-IT systems integration by day. Minecraft and Discord tooling on the side. Based in Germany.
+IT systems integration by day, Minecraft and Discord tooling on the side. Based in Germany.
 
-## What I work on
+## Projects
 
-- **NuviraMC** – Minecraft server community I own and run
-- **WhiteRose** – client mod + launcher, a separate project of mine
-- Bukkit/Paper & Skript plugins, Discord bots (py-cord), skin rendering and resource pack tooling
-- A few open-source Minecraft plugins: LocatorBarRemover, BetterMSG, BetterWarpSystem, DiscordRPC-Fabric, LarroxUtilsAPI
+| Project | What it is |
+| --- | --- |
+| **CubeBlocks** (formerly NuviraMC) | My Minecraft server community. Relaunch planned for early 2027. |
+| **StarlightClient** (formerly WhiteRoseClient) | Fabric client mod |
+| **StarlightLauncher** | Minecraft launcher, rewritten in Rust |
+| **private SkinAPI** | Skin rendering for Java and Bedrock players |
+
+Also: Paper plugins, Discord bots with py-cord, resource pack tooling.
 
 ## Stack
 
-**Languages** ‎ Java · Python · Kotlin · TypeScript · Lua · C# · PowerShell
+**Languages:** Java · Kotlin · Python · TypeScript · Rust · Lua · C# · PowerShell
 
-**Web** ‎ HTML · CSS · JS · React
+**Web:** HTML · CSS · JavaScript · React
 
-**Infra & Tools** ‎ Docker · nginx · SQLite · Git · IntelliJ · PyCharm · Rider · WebStorm · Vim · Ubuntu · Arch
+**Infra:** Linux (Ubuntu, Arch) · Docker · nginx · SQLite · Git
+
+**Editors:** IntelliJ IDEA · PyCharm · Rider · WebStorm · Vim
