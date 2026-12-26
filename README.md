@@ -8,7 +8,7 @@ IT systems integration by day, Minecraft and Discord tooling on the side.
 On the side, I build Paper plugins, Discord bots with py-cord, and resource pack tooling.
 
 ### Stack
-- Languages: Rust, Java, Kotlin, Python, TypeScript, C#, Lua, PowerShell
+- Languages: Rust, Java, Kotlin, Python, TypeScript, Lua, PowerShell
 - Web: React, JavaScript, HTML/CSS
 - Infra: Linux, Docker, nginx, SQLite, Git
 - Tools: JetBrains IDEs (IntelliJ, PyCharm, RustRover, WebStorm), Neovim
